@@ -7,7 +7,7 @@
   "description": "包括一期生的樱坂生写图鉴",
   "imageResourceType": "baseUrl",
   "imageBaseUrl": {
-    "root": "https://raw.githubusercontent.com/8343735/keyaki-template/main",
+    "root": "https://cdn.jsdelivr.net/gh/8343735/keyaki-template@main",
     "format": "webp"
   },
   "members": [
