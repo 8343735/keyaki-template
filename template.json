@@ -7,7 +7,7 @@
   "description": "仅供分享，请勿商用。后续会更新一期生樱坂生写",
   "imageResourceType": "baseUrl",
   "imageBaseUrl": {
-    "root": "https://cdn.jsdelivr.net/gh/8343735/keyaki-template@main",
+    "root": "https://cdn.jsdelivr.net/gh/8343735/keyaki-template@main/template.json",
     "format": "webp"
   },
   "members": [
